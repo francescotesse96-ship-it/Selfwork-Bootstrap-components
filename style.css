@@ -1,0 +1,48 @@
+h1{
+    letter-spacing: 10px;
+    font-size: 4rem;
+}
+
+header{
+    background:linear-gradient(transparent,black), url(./Cinema\ 1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+body{
+    background-color: black;
+}
+
+ul{
+    list-style-type: none;
+}
+
+
+
+.navbar-toggler{
+    background-color: white;
+}
+
+.carousel{
+    width: 40%;
+}
+
+.footer-custom{
+    height: 300px;
+}
+
+nav{
+    z-index: 999;
+}
+
+.list-footer{
+    justify-content: start !important;
+}
+
+
+@media screen and (max-width: 670px){
+    h1{
+        font-size:2rem;
+    }
+}
+    
